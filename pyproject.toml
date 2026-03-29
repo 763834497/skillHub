@@ -1,0 +1,10 @@
+[project]
+name = "stockcal"
+version = "0.1.0"
+description = "中国股票市场人气分析工具"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "akshare>=1.14.0",
+    "pandas>=2.0.0",
+]
